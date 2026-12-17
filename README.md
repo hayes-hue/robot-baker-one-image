@@ -18,7 +18,10 @@ python3 main.py
 ```
 
 Writes the picture to `/output/entry.png` (1024x1024 PNG, under 1 MiB),
-byte for byte the same on every run.
+byte for byte the same on every run. The composition keeps the robot's
+proud face and the leaning loaf large and centered so the joke reads at a
+glance: flour handprint, tilted chef hat, tipped flour bag, heart-shaped
+steam, and a warm uncluttered kitchen behind them.
 
 ---
 
